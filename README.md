@@ -4,7 +4,7 @@ Data, scripts and the scoring tool for the paper. All analyses run in R (tested 
 
 ```r
 install.packages("psych")
-source("analysis.R")         # Sections 4.2 and 4.3: ICC, correlations, Table 2 summary, test-retest
+source("analysis.R")         # Sections 4.2 and 4.3: ICC, correlations, Table 3 summary, test-retest
 source("panel_agreement.R")  # Section 4.1: expert panel agreement
 source("figure2.R")          # writes figure2.pdf
 ```
@@ -16,7 +16,7 @@ source("figure2.R")          # writes figure2.pdf
 | `ICPS_ApplicationGuide.pdf` | Application guide: scoring procedure and the complete rubric (23 factors, levels, scores and descriptions). |
 | `ICPS_calculation_template.xlsx` | Scoring tool: select one anchored level per factor; the ICPS score appears when all 23 factors are rated. |
 | `expert_panel_responses_anonymized.csv` | Expert panel answers (9 experts, 5-point Likert, 7 statements x 4 categories), anonymized (EXP1–EXP9, generic roles). |
-| `internal_study.csv` | Section 4.2 / Table 2: five laboratory systems, SUS presence from the associated published papers (source table/section per row), ICPS at T1 and 20-day retest. |
+| `internal_study.csv` | Section 4.2 / Table 3: five laboratory systems, SUS presence from the associated published papers (source table/section per row), ICPS at T1 and 20-day retest. |
 | `rater_means_as_submitted.csv` | Section 4.3: per-study ICPS score submitted by each rater (DEV1–DEV4 = R1–R4 in the paper). Basis of all external analyses. |
 | `presence_extraction.csv` | Section 4.3: reported presence per study (instrument, range, n, value, source location, normalization to 1–7, inclusion in the correlation). |
 | `raters/` | Factor-level scores of R1–R3 as submitted, with notes on deviations (see `raters/README_raters.md`). |
