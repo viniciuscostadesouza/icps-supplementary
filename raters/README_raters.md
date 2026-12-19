@@ -1,8 +1,8 @@
 # Rater data (external evaluation, Section 4.3)
 
-Four raters (R1–R4) applied the 23-factor ICPS rubric to 17 published VR studies (VE01–VE17, as in Table 3). Files are anonymized copies of what each rater submitted: rater names, file names and spreadsheet metadata were removed; values were not changed.
+Four raters (R1–R4) applied the 23-factor ICPS rubric to 17 published VR studies (VE01–VE17, as in Table 4). Files are anonymized copies of what each rater submitted: rater names, file names and spreadsheet metadata were removed; values were not changed.
 
-Factor codes follow Table 1: E1–E7 (Engagement), IF1–IF2 (Interactive Fidelity), SF1–SF14 (Sensorial Fidelity).
+Factor codes follow Table 2: E1–E7 (Engagement), IF1–IF2 (Interactive Fidelity), SF1–SF14 (Sensorial Fidelity).
 
 ## Files
 
