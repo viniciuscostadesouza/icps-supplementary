@@ -1,0 +1,46 @@
+                       type       ICC lower bound upper bound
+Single_random_raters   ICC2 0.4388253   0.2035421   0.6944293
+Average_random_raters ICC2k 0.7577464   0.5054980   0.9008945
+Rater means:
+DEV1 DEV2 DEV3 DEV4 
+4.52 4.68 4.86 4.64 
+Rater-rater Pearson r:
+     DEV1 DEV2 DEV3 DEV4
+DEV1 1.00 0.09 0.89 0.81
+DEV2 0.09 1.00 0.06 0.11
+DEV3 0.89 0.06 1.00 0.80
+DEV4 0.81 0.11 0.80 1.00
+Post hoc, without DEV2:
+                       type       ICC
+Single_random_raters   ICC2 0.7233324
+Average_random_raters ICC2k 0.8869205
+Main: n = 14, r = 0.21 [95% CI -0.36, 0.67], p = 0.47; rho = 0.17, p = 0.55; mean |diff| = 0.67
+Sensitivity without VE14: n = 13, r = 0.21 [95% CI -0.39, 0.68], p = 0.50; rho = 0.16, p = 0.59; mean |diff| = 0.67
+Laboratory: N = 93, mean |diff| = 0.30
+
+	Pearson's product-moment correlation
+
+data:  I$ICPS_T1 and I$SUS_used
+t = 5.264, df = 3, p-value = 0.01336
+alternative hypothesis: true correlation is not equal to 0
+95 percent confidence interval:
+ 0.4176687 0.9967910
+sample estimates:
+      cor 
+0.9499012 
+
+Test-retest:
+
+	Pearson's product-moment correlation
+
+data:  I$ICPS_T1 and I$ICPS_T2_retest_20d
+t = 3.2937, df = 3, p-value = 0.04595
+alternative hypothesis: true correlation is not equal to 0
+95 percent confidence interval:
+ 0.01284778 0.99240277
+sample estimates:
+      cor 
+0.8850817 
+
+                     type      ICC
+Single_random_raters ICC2 0.871432

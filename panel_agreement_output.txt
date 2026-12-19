@@ -1,0 +1,24 @@
+n = 9 experts
+                   Engagement  Personal_Characteristics Interaction_Fidelity
+Q1_contribute      6/9 (66.7%) 3/9 (33.3%)              6/9 (66.7%)         
+Q2_belong          8/9 (88.9%) 4/9 (44.4%)              6/9 (66.7%)         
+Q3_factor_desc     6/9 (66.7%) 5/9 (55.6%)              2/9 (22.2%)         
+Q4_score_values    3/9 (33.3%) 3/9 (33.3%)              2/9 (22.2%)         
+Q5_level_variation 4/9 (44.4%) 4/9 (44.4%)              2/9 (22.2%)         
+Q6_level_desc      6/9 (66.7%) 4/9 (44.4%)              2/9 (22.2%)         
+Q7_complete        6/9 (66.7%) 3/9 (33.3%)              4/9 (44.4%)         
+                   Display_Fidelity
+Q1_contribute      7/9 (77.8%)     
+Q2_belong          6/9 (66.7%)     
+Q3_factor_desc     5/9 (55.6%)     
+Q4_score_values    3/9 (33.3%)     
+Q5_level_variation 3/9 (33.3%)     
+Q6_level_desc      2/9 (22.2%)     
+Q7_complete        6/9 (66.7%)     
+knowledge_VR_0_10: M = 8.7, range 7-10
+knowledge_presence_0_10: M = 8.7, range 7-10
+
+              Faculty              Industry         PhD candidate 
+                    5                     2                     1 
+University researcher 
+                    1 
