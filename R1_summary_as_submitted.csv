@@ -1,0 +1,18 @@
+study,year,presence_instrument_noted_by_rater,presence_value_noted_by_rater,ICPS_score_submitted
+VE01,2025,ITC-Sense of Presence Inventory,"(μ=3.22, SD=0.611)",4.36
+VE02,2024,IPQ,"4,37",4.8
+VE03,2023,IPQ,"3,5",4.19
+VE04,2023,IPQ,"5,90",4.62
+VE05,2025,IPQ,"4,48",4.2
+VE06,2023,SUSPQ,"4,8",4.86
+VE07,2024,MPS,"3,45",4.78
+VE08,2022,ITC-SOPI,"4,0",4.95
+VE09,2023,IPQ,"3,82",3.91
+VE10,2025,IPQ,"3,71",4.3
+VE11,2022,IPQ,"4,95",4.65
+VE12,2024,Framework SIT,"6,24",4.3
+VE13,2025,IPQ,4.1,4.19
+VE14,2025,ITQ,"3,94",4.56
+VE15,2025,Custom Questionnaire,"7,25",3.8
+VE16,2025,IPQ,"6,13",4.97
+VE17,2025,"SUS, PQ, IPQ, SIP","SUS = 4,61; PQ = 4,95; IPQ = 4,65; SIP = 4,71",5.43
