@@ -30,7 +30,7 @@ report <- function(d, label) {
 report(D, "Main")
 report(D[rownames(D) != "VE14", ], "Sensitivity without VE14")
 
-# Laboratory study (Table 2)
+# Laboratory study (Table 3)
 I <- read.csv("internal_study.csv")
 cat(sprintf("Laboratory: N = %d, mean |diff| = %.2f\n", sum(I$n_exposed), mean(abs(I$ICPS_T1 - I$SUS_used))))
 print(cor.test(I$ICPS_T1, I$SUS_used))
